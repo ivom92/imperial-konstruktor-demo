@@ -16062,6 +16062,7 @@
       "code": "П60 1д1ящ",
       "title": "П60 1д1ящ",
       "category": "tall",
+      "equipmentKind": "oven",
       "dimensionsMm": {
         "widthMm": 600,
         "heightMm": 2196,
@@ -16177,6 +16178,7 @@
       "code": "П60 1д1ящ высокий",
       "title": "П60 1д1ящ высокий",
       "category": "tall",
+      "equipmentKind": "oven",
       "dimensionsMm": {
         "widthMm": 600,
         "heightMm": 2436,
