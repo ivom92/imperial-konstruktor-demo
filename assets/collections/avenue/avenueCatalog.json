@@ -98,14 +98,22 @@
         "cEndCapUppCode": null,
         "cEndCapUnitPriceRub": 400
       }
-    ]
+    ],
+    "lineTitles": {
+      "lProfile": "Профиль GOLA L-образный м/п",
+      "cProfile": "Профиль GOLA C-образный м/п",
+      "lEndCap": "Заглушка GOLA пластик для L-обр профиля к-т ЛВ-ПР",
+      "lCorner90": "Заглушка GOLA внутренний угол 90 градусов пластик для L-обр профиля",
+      "cEndCap": "Заглушка GOLA пластик для C-обр профиля универсальная",
+      "cConnector": "Заглушка GOLA пластик соединительная для C-обр профиля"
+    }
   },
   "continuousPricing": [
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-3025q",
-      "sku": "AV-CT-3025Q",
-      "kitCode": "F01-CT-3025Q",
+      "sku": "ЗАГЛУШКА столешница 3025/Q",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 12400,
       "isProvisional": true
@@ -113,8 +121,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-3027s",
-      "sku": "AV-CT-3027S",
-      "kitCode": "F01-CT-3027S",
+      "sku": "ЗАГЛУШКА столешница 3027/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 9800,
       "isProvisional": true
@@ -122,8 +130,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-5270fl",
-      "sku": "AV-CT-5270FL",
-      "kitCode": "F01-CT-5270FL",
+      "sku": "ЗАГЛУШКА столешница 5270/FL",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 6500,
       "isProvisional": true
@@ -131,8 +139,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-2046s",
-      "sku": "AV-CT-2046S",
-      "kitCode": "F01-CT-2046S",
+      "sku": "ЗАГЛУШКА столешница 2046 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 7200,
       "isProvisional": true
@@ -140,8 +148,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-2047s",
-      "sku": "AV-CT-2047S",
-      "kitCode": "F01-CT-2047S",
+      "sku": "ЗАГЛУШКА столешница 2047 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 6800,
       "isProvisional": true
@@ -149,8 +157,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-3029s",
-      "sku": "AV-CT-3029S",
-      "kitCode": "F01-CT-3029S",
+      "sku": "ЗАГЛУШКА столешница 3029 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 12800,
       "isProvisional": true
@@ -158,8 +166,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-3122s",
-      "sku": "AV-CT-3122S",
-      "kitCode": "F01-CT-3122S",
+      "sku": "ЗАГЛУШКА столешница 3122/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 8600,
       "isProvisional": true
@@ -167,8 +175,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-3124s",
-      "sku": "AV-CT-3124S",
-      "kitCode": "F01-CT-3124S",
+      "sku": "ЗАГЛУШКА столешница 3124/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 9000,
       "isProvisional": true
@@ -176,8 +184,8 @@
     {
       "surfaceKind": "countertop",
       "materialId": "mat-avenue-ctop-7351s",
-      "sku": "AV-CT-7351S",
-      "kitCode": "F01-CT-7351S",
+      "sku": "ЗАГЛУШКА столешница 7351/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 8200,
       "isProvisional": true
@@ -185,8 +193,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-3025q",
-      "sku": "AV-BS-3025Q",
-      "kitCode": "F01-BS-3025Q",
+      "sku": "ЗАГЛУШКА фартук 3025/Q",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 4100,
       "isProvisional": true
@@ -194,8 +202,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-3027s",
-      "sku": "AV-BS-3027S",
-      "kitCode": "F01-BS-3027S",
+      "sku": "ЗАГЛУШКА фартук 3027/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 4100,
       "isProvisional": true
@@ -203,8 +211,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-5270fl",
-      "sku": "AV-BS-5270FL",
-      "kitCode": "F01-BS-5270FL",
+      "sku": "ЗАГЛУШКА фартук 5270/FL",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3200,
       "isProvisional": true
@@ -212,8 +220,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-2046s",
-      "sku": "AV-BS-2046S",
-      "kitCode": "F01-BS-2046S",
+      "sku": "ЗАГЛУШКА фартук 2046 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3400,
       "isProvisional": true
@@ -221,8 +229,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-2047s",
-      "sku": "AV-BS-2047S",
-      "kitCode": "F01-BS-2047S",
+      "sku": "ЗАГЛУШКА фартук 2047 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3400,
       "isProvisional": true
@@ -230,8 +238,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-3029s",
-      "sku": "AV-BS-3029S",
-      "kitCode": "F01-BS-3029S",
+      "sku": "ЗАГЛУШКА фартук 3029 S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 4300,
       "isProvisional": true
@@ -239,8 +247,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-3122s",
-      "sku": "AV-BS-3122S",
-      "kitCode": "F01-BS-3122S",
+      "sku": "ЗАГЛУШКА фартук 3122/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3800,
       "isProvisional": true
@@ -248,8 +256,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-3124s",
-      "sku": "AV-BS-3124S",
-      "kitCode": "F01-BS-3124S",
+      "sku": "ЗАГЛУШКА фартук 3124/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3800,
       "isProvisional": true
@@ -257,8 +265,8 @@
     {
       "surfaceKind": "backsplash",
       "materialId": "mat-avenue-bs-7351s",
-      "sku": "AV-BS-7351S",
-      "kitCode": "F01-BS-7351S",
+      "sku": "ЗАГЛУШКА фартук 7351/S",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 3600,
       "isProvisional": true
@@ -266,8 +274,8 @@
     {
       "surfaceKind": "plinth",
       "materialId": "mat-avenue-plinth-black",
-      "sku": "AV-PL-BLACK",
-      "kitCode": "F01-PL-BLACK",
+      "sku": "ЗАГЛУШКА цоколь чёрный",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 900,
       "isProvisional": true
@@ -275,8 +283,8 @@
     {
       "surfaceKind": "plinth",
       "materialId": "mat-avenue-plinth-white",
-      "sku": "AV-PL-WHITE",
-      "kitCode": "F01-PL-WHITE",
+      "sku": "ЗАГЛУШКА цоколь белый",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 900,
       "isProvisional": true
@@ -284,8 +292,8 @@
     {
       "surfaceKind": "plinth",
       "materialId": "mat-avenue-plinth-cashmere",
-      "sku": "AV-PL-CASHMERE",
-      "kitCode": "F01-PL-CASHMERE",
+      "sku": "ЗАГЛУШКА цоколь кашемир",
+      "kitCode": null,
       "uppCode": null,
       "pricePerMeterRub": 900,
       "isProvisional": true
