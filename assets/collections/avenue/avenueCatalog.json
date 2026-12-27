@@ -2766,7 +2766,8 @@
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
         "isApproximate": false
       }
@@ -2786,13 +2787,14 @@
       ],
       "asset": {
         "kind": "glb",
-        "url": "/assets/collections/avenue/models/n40-3yasch-sb.glb",
+        "url": "/assets/collections/avenue/models/n40-3yasch-sb-innotech.glb",
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
-        "isApproximate": false
+        "isApproximate": true
       }
     },
     {
@@ -2886,7 +2888,8 @@
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
         "isApproximate": false
       }
@@ -2906,13 +2909,14 @@
       ],
       "asset": {
         "kind": "glb",
-        "url": "/assets/collections/avenue/models/n50-3yasch-sb.glb",
+        "url": "/assets/collections/avenue/models/n50-3yasch-sb-innotech.glb",
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
-        "isApproximate": false
+        "isApproximate": true
       }
     },
     {
@@ -3006,7 +3010,8 @@
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
         "isApproximate": false
       }
@@ -3026,13 +3031,14 @@
       ],
       "asset": {
         "kind": "glb",
-        "url": "/assets/collections/avenue/models/n60-2yasch-sb.glb",
+        "url": "/assets/collections/avenue/models/n60-2yasch-sb-innotech.glb",
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
-        "isApproximate": false
+        "isApproximate": true
       }
     },
     {
@@ -3078,7 +3084,8 @@
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
         "isApproximate": false
       }
@@ -3098,13 +3105,14 @@
       ],
       "asset": {
         "kind": "glb",
-        "url": "/assets/collections/avenue/models/n60-3yasch-sb.glb",
+        "url": "/assets/collections/avenue/models/n60-3yasch-sb-innotech.glb",
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
-        "isApproximate": false
+        "isApproximate": true
       }
     },
     {
@@ -3223,7 +3231,8 @@
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
         "isApproximate": false
       }
@@ -3243,13 +3252,14 @@
       ],
       "asset": {
         "kind": "glb",
-        "url": "/assets/collections/avenue/models/n80-2yasch-sb.glb",
+        "url": "/assets/collections/avenue/models/n80-2yasch-sb-innotech.glb",
         "normalizePivotToCarcass": false,
         "slots": [
           "slot_carcass",
-          "slot_facade"
+          "slot_facade",
+          "slot_equipment"
         ],
-        "isApproximate": false
+        "isApproximate": true
       }
     },
     {
