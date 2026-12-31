@@ -3984,6 +3984,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "400×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -4098,6 +4099,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "400×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -4172,6 +4174,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "400×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -4999,6 +5002,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "500×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5113,6 +5117,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "500×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5187,6 +5192,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "500×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5262,6 +5268,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "600×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5375,6 +5382,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "600×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5448,6 +5456,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "600×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -5899,6 +5908,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "800×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -6012,6 +6022,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "800×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -6085,6 +6096,7 @@
         "heightMm": 360,
         "depthMm": 559
       },
+      "displayDimensionsLabel": "800×577×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 2196,
       "golaRole": "none",
@@ -6159,7 +6171,7 @@
         "heightMm": 355,
         "depthMm": 573
       },
-      "displayDimensionsLabel": "16/18×573×355",
+      "displayDimensionsLabel": "18×573×355",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6208,6 +6220,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×573×355",
           "priceRub": 2840
         },
         {
@@ -6218,6 +6231,7 @@
           "uppCode": "00000071017",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×573×355",
           "priceRub": 2840
         },
         {
@@ -6228,6 +6242,7 @@
           "uppCode": "00000071005",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×573×355",
           "priceRub": 2840
         },
         {
@@ -6238,6 +6253,7 @@
           "uppCode": "00000081356",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×573×355",
           "priceRub": 2840
         },
         {
@@ -6248,6 +6264,7 @@
           "uppCode": "00000081431",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×573×355",
           "priceRub": 2840
         },
         {
@@ -6258,6 +6275,7 @@
           "uppCode": "00000081506",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×573×355",
           "priceRub": 2840
         }
       ]
@@ -6273,7 +6291,7 @@
         "heightMm": 355,
         "depthMm": 344
       },
-      "displayDimensionsLabel": "16/18×344×355",
+      "displayDimensionsLabel": "18×344×355",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6322,6 +6340,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×344×355",
           "priceRub": 1880
         },
         {
@@ -6332,6 +6351,7 @@
           "uppCode": "00000082124",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×344×355",
           "priceRub": 1880
         },
         {
@@ -6342,6 +6362,7 @@
           "uppCode": "00000082126",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×344×355",
           "priceRub": 1880
         },
         {
@@ -6352,6 +6373,7 @@
           "uppCode": "00000082127",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×344×355",
           "priceRub": 1880
         },
         {
@@ -6362,6 +6384,7 @@
           "uppCode": "00000082128",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×344×355",
           "priceRub": 1880
         },
         {
@@ -6372,6 +6395,7 @@
           "uppCode": "00000082129",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×344×355",
           "priceRub": 1880
         }
       ]
@@ -6387,7 +6411,7 @@
         "heightMm": 714,
         "depthMm": 344
       },
-      "displayDimensionsLabel": "16/18×344×714",
+      "displayDimensionsLabel": "18×344×714",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6436,6 +6460,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×344×714",
           "priceRub": 3340
         },
         {
@@ -6446,6 +6471,7 @@
           "uppCode": "00000071018",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×344×714",
           "priceRub": 3340
         },
         {
@@ -6456,6 +6482,7 @@
           "uppCode": "00000071006",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×344×714",
           "priceRub": 3340
         },
         {
@@ -6466,6 +6493,7 @@
           "uppCode": "00000081357",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×344×714",
           "priceRub": 3340
         },
         {
@@ -6476,6 +6504,7 @@
           "uppCode": "00000081432",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×344×714",
           "priceRub": 3340
         },
         {
@@ -6486,6 +6515,7 @@
           "uppCode": "00000081507",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×344×714",
           "priceRub": 3340
         }
       ]
@@ -6501,7 +6531,7 @@
         "heightMm": 954,
         "depthMm": 344
       },
-      "displayDimensionsLabel": "16/18×344×954",
+      "displayDimensionsLabel": "18×344×954",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6550,6 +6580,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×344×954",
           "priceRub": 4330
         },
         {
@@ -6560,6 +6591,7 @@
           "uppCode": "00000071019",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×344×954",
           "priceRub": 4330
         },
         {
@@ -6570,6 +6602,7 @@
           "uppCode": "00000071007",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×344×954",
           "priceRub": 4330
         },
         {
@@ -6580,6 +6613,7 @@
           "uppCode": "00000081358",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×344×954",
           "priceRub": 4330
         },
         {
@@ -6590,6 +6624,7 @@
           "uppCode": "00000081433",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×344×954",
           "priceRub": 4330
         },
         {
@@ -6600,6 +6635,7 @@
           "uppCode": "00000081508",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×344×954",
           "priceRub": 4330
         }
       ]
@@ -6615,7 +6651,7 @@
         "heightMm": 751,
         "depthMm": 573
       },
-      "displayDimensionsLabel": "16/18×573×751",
+      "displayDimensionsLabel": "18×573×751",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6664,6 +6700,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×573×751",
           "priceRub": 5320
         },
         {
@@ -6674,6 +6711,7 @@
           "uppCode": "00000071020",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×573×751",
           "priceRub": 5320
         },
         {
@@ -6684,6 +6722,7 @@
           "uppCode": "00000071008",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×573×751",
           "priceRub": 5320
         },
         {
@@ -6694,6 +6733,7 @@
           "uppCode": "00000081359",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×573×751",
           "priceRub": 5320
         },
         {
@@ -6704,6 +6744,7 @@
           "uppCode": "00000081434",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×573×751",
           "priceRub": 5320
         },
         {
@@ -6714,6 +6755,7 @@
           "uppCode": "00000081509",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×573×751",
           "priceRub": 5320
         }
       ]
@@ -6729,7 +6771,7 @@
         "heightMm": 2046,
         "depthMm": 573
       },
-      "displayDimensionsLabel": "16/18×573×2046",
+      "displayDimensionsLabel": "18×573×2046",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6778,6 +6820,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×573×2046",
           "priceRub": 13350
         },
         {
@@ -6788,6 +6831,7 @@
           "uppCode": "00000071021",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×573×2046",
           "priceRub": 13350
         },
         {
@@ -6798,6 +6842,7 @@
           "uppCode": "00000071009",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×573×2046",
           "priceRub": 13350
         },
         {
@@ -6808,6 +6853,7 @@
           "uppCode": "00000081361",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×573×2046",
           "priceRub": 13350
         },
         {
@@ -6818,6 +6864,7 @@
           "uppCode": "00000081436",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×573×2046",
           "priceRub": 13350
         },
         {
@@ -6828,6 +6875,7 @@
           "uppCode": "00000081511",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×573×2046",
           "priceRub": 13350
         }
       ]
@@ -6843,7 +6891,7 @@
         "heightMm": 2286,
         "depthMm": 573
       },
-      "displayDimensionsLabel": "16/18×573×2286",
+      "displayDimensionsLabel": "18×573×2286",
       "plinthHeightMm": 0,
       "defaultElevationMm": 0,
       "golaRole": "none",
@@ -6892,6 +6940,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "18×573×2286",
           "priceRub": 14840
         },
         {
@@ -6902,6 +6951,7 @@
           "uppCode": "00000071022",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "18×573×2286",
           "priceRub": 14840
         },
         {
@@ -6912,6 +6962,7 @@
           "uppCode": "00000071010",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "16×573×2286",
           "priceRub": 14840
         },
         {
@@ -6922,6 +6973,7 @@
           "uppCode": "00000081360",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "16×573×2286",
           "priceRub": 14840
         },
         {
@@ -6932,6 +6984,7 @@
           "uppCode": "00000081435",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "16×573×2286",
           "priceRub": 14840
         },
         {
@@ -6942,6 +6995,7 @@
           "uppCode": "00000081510",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "16×573×2286",
           "priceRub": 14840
         }
       ]
@@ -6957,6 +7011,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "200×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7071,6 +7126,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "200×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7186,6 +7242,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "300×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7300,6 +7357,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "300×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7415,6 +7473,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7529,6 +7588,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7603,6 +7663,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7677,6 +7738,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7752,6 +7814,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7826,6 +7889,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7901,6 +7965,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -7976,6 +8041,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8091,6 +8157,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "400×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8206,6 +8273,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "450×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8320,6 +8388,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "450×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8435,6 +8504,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "500×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8549,6 +8619,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "500×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8623,6 +8694,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "500×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8698,6 +8770,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "500×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8813,6 +8886,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "500×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -8928,6 +9002,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9041,6 +9116,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9155,6 +9231,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9270,6 +9347,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9344,6 +9422,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9418,6 +9497,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9493,6 +9573,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9568,6 +9649,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9641,6 +9723,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9716,6 +9799,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -9829,6 +9913,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×600×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "cornerGeometryMm": {
@@ -9948,6 +10033,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×600×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "cornerGeometryMm": {
@@ -10068,6 +10154,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×600×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "cornerGeometryMm": {
@@ -10188,6 +10275,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10302,6 +10390,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "600×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10416,6 +10505,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10529,6 +10619,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10602,6 +10693,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10675,6 +10767,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10749,6 +10842,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10822,6 +10916,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10896,6 +10991,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -10971,6 +11067,7 @@
         "heightMm": 720,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×720",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -11084,6 +11181,7 @@
         "heightMm": 360,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×360",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -11198,6 +11296,7 @@
         "heightMm": 960,
         "depthMm": 330
       },
+      "displayDimensionsLabel": "800×348×960",
       "plinthHeightMm": 0,
       "defaultElevationMm": 1476,
       "golaRole": "none",
@@ -11313,6 +11412,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "896×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "cornerGeometryMm": {
@@ -11433,6 +11533,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "200×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -11549,6 +11650,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "200×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -11664,6 +11766,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "300×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -11779,6 +11882,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "400×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -11894,6 +11998,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "400×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12010,6 +12115,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "400×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12126,6 +12232,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "400×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12242,6 +12349,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "450×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -12357,6 +12465,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "500×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -12472,6 +12581,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "500×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12588,6 +12698,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "500×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12704,6 +12815,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "500×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -12820,6 +12932,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -12934,6 +13047,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -13049,6 +13163,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13165,6 +13280,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13281,6 +13397,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13397,6 +13514,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13513,6 +13631,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13629,6 +13748,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -13746,6 +13866,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "countertopCutoutMm": {
@@ -13866,6 +13987,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "600×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "countertopCutoutMm": {
@@ -13986,6 +14108,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "800×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top",
@@ -14100,6 +14223,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "800×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -14216,6 +14340,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "800×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -14332,6 +14457,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "800×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "l_top_and_c_mid",
@@ -14449,6 +14575,7 @@
         "depthMm": 523
       },
       "wallServiceGapMm": 36,
+      "displayDimensionsLabel": "800×541×899",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "countertopCutoutMm": {
@@ -14621,6 +14748,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "446×18×714",
           "priceRub": 5920
         },
         {
@@ -14631,6 +14759,7 @@
           "uppCode": "00000071605",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "450×18×714",
           "priceRub": 5920
         },
         {
@@ -14641,6 +14770,7 @@
           "uppCode": "00000071613",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "450×16×714",
           "priceRub": 5920
         },
         {
@@ -14651,6 +14781,7 @@
           "uppCode": "00000081393",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "450×16×714",
           "priceRub": 5920
         },
         {
@@ -14661,6 +14792,7 @@
           "uppCode": "00000081468",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "450×16×714",
           "priceRub": 5920
         },
         {
@@ -14671,6 +14803,7 @@
           "uppCode": "00000082503",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "450×16×714",
           "priceRub": 5920
         }
       ]
@@ -14739,6 +14872,7 @@
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-natural",
           "isDefault": true,
+          "displayDimensionsLabel": "596×18×714",
           "priceRub": 7560
         },
         {
@@ -14749,6 +14883,7 @@
           "uppCode": "00000071610",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-oak-tobacco",
+          "displayDimensionsLabel": "596×18×714",
           "priceRub": 7560
         },
         {
@@ -14759,6 +14894,7 @@
           "uppCode": "00000071614",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-light-khaki",
+          "displayDimensionsLabel": "596×16×714",
           "priceRub": 7560
         },
         {
@@ -14769,6 +14905,7 @@
           "uppCode": "00000081404",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-glow",
+          "displayDimensionsLabel": "596×16×714",
           "priceRub": 7560
         },
         {
@@ -14779,6 +14916,7 @@
           "uppCode": "00000081479",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-monolith-ebony",
+          "displayDimensionsLabel": "596×16×714",
           "priceRub": 7560
         },
         {
@@ -14789,6 +14927,7 @@
           "uppCode": "00000082504",
           "facadeId": "facade-avenue-plain",
           "facadeMaterialId": "mat-avenue-facade-strong-ocean",
+          "displayDimensionsLabel": "596×16×714",
           "priceRub": 7560
         }
       ]
@@ -14805,6 +14944,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "300×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -14880,6 +15020,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "300×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -14955,6 +15096,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "400×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -15069,6 +15211,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "400×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -15936,6 +16079,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "400×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16011,6 +16155,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "400×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16087,6 +16232,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16203,6 +16349,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16319,6 +16466,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16433,6 +16581,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16549,6 +16698,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16670,6 +16820,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16791,6 +16942,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2196",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
@@ -16905,6 +17057,7 @@
         "depthMm": 559
       },
       "wallServiceGapMm": 0,
+      "displayDimensionsLabel": "600×577×2436",
       "plinthHeightMm": 145,
       "defaultElevationMm": 0,
       "golaRole": "integrated",
