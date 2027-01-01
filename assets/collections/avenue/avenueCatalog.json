@@ -11417,8 +11417,9 @@
       "defaultElevationMm": 0,
       "cornerGeometryMm": {
         "cornerKind": "blind",
-        "blindWidthMm": 459,
-        "doorWidthMm": 437,
+        "blindWidthMm": 496,
+        "doorWidthMm": 400,
+        "savedSetbacksMm": [141],
         "perpendicularWallClearanceMm": 600
       },
       "golaRole": "l_top",
