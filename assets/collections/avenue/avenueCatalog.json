@@ -3900,9 +3900,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82287-25882",
       "defaultKitCode": "82287",
@@ -4010,7 +4011,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -4126,7 +4127,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
@@ -4202,7 +4203,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
@@ -5028,7 +5029,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -5144,7 +5145,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
@@ -5220,7 +5221,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
@@ -5292,15 +5293,16 @@
           "facade-avenue-plain"
         ],
         "defaultFacadeId": "facade-avenue-plain",
-        "doorCount": 2,
+        "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82285-25882",
       "defaultKitCode": "82285",
@@ -5407,16 +5409,17 @@
           "facade-avenue-plain"
         ],
         "defaultFacadeId": "facade-avenue-plain",
-        "doorCount": 2,
+        "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82401-16",
       "defaultKitCode": "82401",
@@ -5482,16 +5485,17 @@
           "facade-avenue-plain"
         ],
         "defaultFacadeId": "facade-avenue-plain",
-        "doorCount": 2,
+        "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "hasGlassVitrine": true,
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82905-16",
       "defaultKitCode": "82905",
@@ -5934,7 +5938,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 2,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -8068,7 +8072,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -8797,7 +8801,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -9945,13 +9949,14 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 2,
         "drawerCount": 0,
-        "doorOpenStyle": "hinged",
+        "doorOpenStyle": "bifold_90",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82314-25882",
       "defaultKitCode": "82314",
@@ -10066,13 +10071,14 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 2,
         "drawerCount": 0,
-        "doorOpenStyle": "hinged",
+        "doorOpenStyle": "bifold_90",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82496-25882",
       "defaultKitCode": "82496",
@@ -10187,13 +10193,14 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 2,
         "drawerCount": 0,
-        "doorOpenStyle": "hinged",
+        "doorOpenStyle": "bifold_90",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82315-25882",
       "defaultKitCode": "82315",
@@ -10300,15 +10307,16 @@
           "facade-avenue-plain"
         ],
         "defaultFacadeId": "facade-avenue-plain",
-        "doorCount": 2,
+        "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82295-25882",
       "defaultKitCode": "82295",
@@ -11208,7 +11216,7 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 2,
         "drawerCount": 0,
-        "doorOpenStyle": "lift_up",
+        "doorOpenStyle": "hinged",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
@@ -11449,9 +11457,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82346-25882",
       "defaultKitCode": "82346",
@@ -11677,14 +11686,13 @@
         "defaultFacadeId": "facade-avenue-plain",
         "doorCount": 1,
         "drawerCount": 0,
-        "doorOpenStyle": "hinged",
+        "doorOpenStyle": "drawer",
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "left",
-          "right"
+          "none"
         ],
-        "defaultOrientation": "left"
+        "defaultOrientation": "none"
       },
       "defaultSku": "82323-25882",
       "defaultKitCode": "82323",
@@ -14729,10 +14737,9 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "left",
-          "right"
+          "none"
         ],
-        "defaultOrientation": "left"
+        "defaultOrientation": "none"
       },
       "defaultSku": "82329-25882",
       "defaultKitCode": "82329",
@@ -14978,9 +14985,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82428-16",
       "defaultKitCode": "82428",
@@ -15054,9 +15062,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82429-16",
       "defaultKitCode": "82429",
@@ -15127,9 +15136,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82347-25882",
       "defaultKitCode": "82347",
@@ -15243,9 +15253,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82348-25882",
       "defaultKitCode": "82348",
@@ -16113,9 +16124,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82430-16",
       "defaultKitCode": "82430",
@@ -16189,9 +16201,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82431-16",
       "defaultKitCode": "82431",
@@ -16497,9 +16510,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82353-25882",
       "defaultKitCode": "82353",
@@ -16613,9 +16627,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82354-25882",
       "defaultKitCode": "82354",
@@ -16729,9 +16744,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82357-25911",
       "defaultKitCode": "82357",
@@ -16852,9 +16868,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82358-25911",
       "defaultKitCode": "82358",
@@ -16973,9 +16990,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82355-25882",
       "defaultKitCode": "82355",
@@ -17089,9 +17107,10 @@
         "handleIds": [],
         "defaultHandleId": null,
         "supportedOrientations": [
-          "none"
+          "left",
+          "right"
         ],
-        "defaultOrientation": "none"
+        "defaultOrientation": "left"
       },
       "defaultSku": "82356-25882",
       "defaultKitCode": "82356",
